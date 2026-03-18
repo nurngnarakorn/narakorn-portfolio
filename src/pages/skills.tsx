@@ -20,7 +20,16 @@ export default function Skills() {
           <li>Nuxt.js</li>
           <li>PHP</li>
           <li>Python</li>
-          {/* Add more skills here */}
+          <li>React</li>
+          <li>Vue.js</li>
+          <li>Node.js</li>
+          <li>MySQL</li>
+          <li>PostgreSQL</li>
+          <li>MongoDB</li>
+          <li>Docker</li>
+          <li>Git</li>
+          <li>REST APIs</li>
+          <li>Tailwind CSS</li>
         </ul>
       </main>
     </div>
